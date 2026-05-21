@@ -40,6 +40,21 @@
     </div>
   </div>
 
+  <div class="question-count-selector">
+    <p class="level-label">Questions</p>
+    <div class="count-control">
+      <button class="btn-count-step" id="btn-count-minus" aria-label="Fewer questions">−</button>
+      <div class="count-display">
+        <span class="count-value" id="count-value">10</span>
+        <span class="count-unit">questions</span>
+      </div>
+      <button class="btn-count-step" id="btn-count-plus" aria-label="More questions">+</button>
+    </div>
+    <input type="range" id="question-count" class="count-slider"
+           min="5" max="50" step="5" value="10"
+           aria-label="Number of questions">
+  </div>
+
   <div class="start-bar">
     <button class="btn-start" id="btn-start" disabled>
       Start Quiz →
