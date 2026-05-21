@@ -1,5 +1,6 @@
-const selectedIds  = JSON.parse(localStorage.getItem('selectedCounters') || '[]');
-const quizLevel    = parseInt(localStorage.getItem('quizLevel') || '1', 10);
+const selectedIds    = JSON.parse(localStorage.getItem('selectedCounters') || '[]');
+const quizLevel      = parseInt(localStorage.getItem('quizLevel') || '1', 10);
+const questionCount  = parseInt(localStorage.getItem('questionCount') || '10', 10);
 
 if (selectedIds.length === 0) {
   window.location.href = 'index.html';
@@ -29,7 +30,7 @@ selectedIds.forEach(id => {
   });
 });
 shuffle(rawPool);
-const pool = rawPool.slice(0, 50); // cap at 50 per session
+const pool = rawPool.slice(0, questionCount);
 
 // ── State ──────────────────────────────────────────────────────
 let current = 0;
