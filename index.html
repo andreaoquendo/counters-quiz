@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>助数詞クイズ — Japanese Counters Quiz</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <p class="top-label">日本語レッスン</p>
+  <h1>助数詞クイズ</h1>
+  <p class="subtitle">Japanese Counters Quiz</p>
+  <div class="divider">〜</div>
+</header>
+
+<main class="page">
+  <div class="toolbar">
+    <h2>Choose your counters to practice</h2>
+    <button class="btn-text" id="btn-all">Select All</button>
+    <button class="btn-text" id="btn-clear">Clear</button>
+  </div>
+
+  <div class="counter-grid" id="counter-grid">
+    <!-- cards injected by app.js -->
+  </div>
+
+  <div class="level-selector">
+    <p class="level-label">Difficulty</p>
+    <div class="level-btns">
+      <button class="btn-level active" data-level="1">
+        <span class="level-num">Lv 1</span>
+        <span class="level-desc">Hints shown</span>
+      </button>
+      <button class="btn-level" data-level="2">
+        <span class="level-num">Lv 2</span>
+        <span class="level-desc">No hints</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="start-bar">
+    <button class="btn-start" id="btn-start" disabled>
+      Start Quiz →
+    </button>
+    <p class="start-hint" id="start-hint">Select at least one counter to begin</p>
+  </div>
+</main>
+
+<script src="data.js?v=2"></script>
+<script src="sounds.js?v=2"></script>
+<script src="app.js?v=2"></script>
+</body>
+</html>

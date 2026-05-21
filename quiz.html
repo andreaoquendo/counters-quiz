@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz — 助数詞クイズ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="quiz-screen">
+  <header class="quiz-header">
+    <a class="back-link" href="index.html">← Back to selection</a>
+    <h1>助数詞クイズ</h1>
+
+    <div class="progress-wrap">
+      <div class="progress-info">
+        <span id="q-counter">Question 1 / 10</span>
+        <span id="q-score">0 correct</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill" style="width:0%"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="question-area">
+      <div class="question-card">
+        <div class="q-number" id="q-number">3</div>
+        <div class="q-emoji"  id="q-emoji">🍎</div>
+        <div class="q-word"   id="q-word">りんご</div>
+        <div class="q-english" id="q-english">3 apples</div>
+        <div class="q-prompt" id="q-prompt">なんと読みますか？<br><small>How do you read this?</small></div>
+      </div>
+
+      <div class="answers-grid" id="answers-grid">
+        <!-- injected by quiz.js -->
+      </div>
+
+      <div class="feedback-bar" id="feedback-bar"></div>
+
+      <button class="btn-next" id="btn-next">Next →</button>
+    </div>
+  </main>
+</div>
+
+<div id="results-screen" style="display:none">
+  <div class="results-page">
+    <div class="results-emoji" id="res-emoji">🎉</div>
+    <div class="results-title" id="res-title">Quiz Complete!</div>
+    <div class="results-score" id="res-score">8 / 10</div>
+    <div class="results-stars" id="res-stars">★★★</div>
+
+    <div class="breakdown" id="breakdown">
+      <div class="breakdown-title">Breakdown by Counter</div>
+      <div id="breakdown-rows"></div>
+    </div>
+
+    <div class="results-actions">
+      <button class="btn-retry" id="btn-retry">Try Again</button>
+      <a class="btn-back" href="index.html">← Change Counters</a>
+    </div>
+  </div>
+</div>
+
+<script src="data.js?v=2"></script>
+<script src="sounds.js?v=2"></script>
+<script src="quiz.js?v=2"></script>
+</body>
+</html>
